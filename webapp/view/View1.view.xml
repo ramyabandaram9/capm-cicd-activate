@@ -4,6 +4,10 @@
     <Page id="page" title="{i18n>title}">
     <content>
       <Text id="TXTId" text="Application for CTMS Testing"></Text>
+
+      <VBox >
+       <Text text="newline"></Text>
+      </VBox>
     </content>
     </Page>
 </mvc:View>
