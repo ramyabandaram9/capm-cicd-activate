@@ -1,0 +1,9 @@
+<mvc:View controllerName="zctmsapp.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page" title="{i18n>title}">
+    <content>
+      <Text id="TXTId" text="Application for CTMS Testing"></Text>
+    </content>
+    </Page>
+</mvc:View>
